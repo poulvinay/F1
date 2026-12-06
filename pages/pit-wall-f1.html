@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pit Wall · F1 data</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/pit-wall-f1.css">
+<link rel="stylesheet" href="../assets/css/editorial-redesign.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#/"><span class="mk"><i></i><i></i><i></i></span>PIT WALL <small>live F1 data</small></a>
+  <nav><a href="#/" data-nav="season">Season</a><a href="#/latest" data-nav="latest" class="hide-sm">Latest session</a><a href="openf1-api-explorer.html" class="hide-sm">API Explorer</a></nav>
+  <span class="sp"></span>
+  <select class="sel" id="yearSel" aria-label="Season"></select>
+  <button class="btn" id="setBtn" aria-label="Settings" title="Settings"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg><span class="hide-sm">Settings</span></button>
+</header>
+<div class="kerb"></div>
+<div class="net" id="net"></div>
+<div class="crumbs" id="crumbs"></div>
+<main id="app"><div class="wrap"><div class="skel big" style="margin-top:20px"></div></div></main>
+<footer>Data from <a href="https://openf1.org" target="_blank" rel="noopener">OpenF1</a>, an unofficial open API. This site is a fan project, not associated with the Formula 1 companies. Times are shown in your local time zone.</footer>
+<dialog id="settings"><div class="in">
+  <h3>Settings</h3>
+  <p class="muted" style="margin:0;font-size:14.5px">Historical data (2023 onward) is free. While a session is live, OpenF1 may require a paid API token — paste it here to unlock live data. It stays in this browser only.</p>
+  <input id="tokIn" type="password" placeholder="OpenF1 API token (optional)" autocomplete="off">
+  <div style="display:flex;gap:8px;justify-content:flex-end;flex-wrap:wrap">
+    <button class="btn" id="clrCache">Clear data cache</button>
+    <button class="btn" id="closeSet">Close</button>
+    <button class="btn red" id="saveSet">Save</button>
+  </div>
+</div></dialog>
+
+<script src="../assets/js/openf1-common.js"></script>
+<script src="../assets/js/pit-wall-f1.js"></script>
+</body>
+</html>
