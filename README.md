@@ -41,6 +41,20 @@ Open the [Pit Wall dashboard](http://localhost:8000/) or the [OpenF1 API Explore
 
 Each page has its own stylesheet and application script. The shared OpenF1 transport in `assets/js/openf1-common.js` bounds concurrent calls and spaces request starts.
 
+## Screenshots
+
+### Season dashboard
+
+![Pit Wall season dashboard](assets/screenshots/season-dashboard.png)
+
+### Season standings
+
+![Driver and constructors' standings](assets/screenshots/season-standings.png)
+
+### Telemetry studio
+
+![Telemetry traces and track map](assets/screenshots/telemetry-studio.png)
+
 ## On the pit wall
 
 ### Season dashboard
