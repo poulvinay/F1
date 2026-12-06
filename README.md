@@ -10,7 +10,7 @@ No build step or package install is needed. Serve the project from its root dire
 python3 -m http.server 8000
 ```
 
-Open the [Pit Wall dashboard](http://localhost:8000/pages/pit-wall-f1.html) or the [OpenF1 API Explorer](http://localhost:8000/pages/openf1-api-explorer.html).
+Open the [Pit Wall dashboard](http://localhost:8000/) or the [OpenF1 API Explorer](http://localhost:8000/pages/openf1-api-explorer.html).
 
 > The pages call the OpenF1 API directly. Live data may require an API token; add it in Pit Wall settings or the Explorer token field. The Pit Wall token is stored in this browser.
 
@@ -19,8 +19,8 @@ Open the [Pit Wall dashboard](http://localhost:8000/pages/pit-wall-f1.html) or t
 ```text
 .
 ├── README.md
+├── index.html
 ├── pages/
-│   ├── pit-wall-f1.html
 │   └── openf1-api-explorer.html
 └── assets/
     ├── css/
